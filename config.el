@@ -6,7 +6,7 @@
 
 ;;; Redefine Missing spacemacs variables & functions
 
-(defvar spacemacs-version doom-version)
+(defvar spacemacs-version (doom-version))
 (defvar spacemacs-post-user-config-hook nil
   "Hook run after dotspacemacs/user-config")
 (defvar spacemacs-post-user-config-hook-run nil
