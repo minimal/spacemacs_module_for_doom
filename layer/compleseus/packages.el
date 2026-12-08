@@ -158,7 +158,7 @@
       "#" #'consult-register
       "*" #'spacemacs/compleseus-search-default
       "/" #'spacemacs/compleseus-search-projectile-auto
-      "bb" #'spacemacs/compleseus-switch-to-buffer
+      ;; "bb" #'spacemacs/compleseus-switch-to-buffer
       "bB" #'consult-buffer
       "fb" #'consult-bookmark
       "ff" #'spacemacs/compleseus-find-file
